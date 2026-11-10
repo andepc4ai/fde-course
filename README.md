@@ -1,0 +1,35 @@
+# FDE Full Course: code
+
+Free course: from fresher to Forward Deployed Engineer (FDE), by Andep C.
+
+Every class has its own folder with the exact code shown in the video.
+All programs use only Python's built-in libraries, so there is nothing extra to install.
+
+| Folder | Class | What is inside |
+|---|---|---|
+| [class01](class01) | Class 1: What is an FDE? | `ticket_summary.py` counts support tickets; `check_data.py` checks a client's file before trusting it |
+| [class02](class02) | Class 2: The full course roadmap | `study_plan.py` shows how many weeks each module takes at your pace |
+| [class03](class03) | Class 3: Your ₹0 laptop setup | `hello.py` and `setup_check.py` check that Python works |
+
+## How to run
+
+You need Python 3.12 or later (Class 3 shows how to install it).
+
+```
+cd class01
+python ticket_summary.py
+python check_data.py messy_tickets.csv
+
+cd ../class02
+python study_plan.py        # 7 classes a week
+python study_plan.py 5      # 5 classes a week
+
+cd ../class03
+python hello.py
+python setup_check.py
+```
+
+## Follow the course
+
+- YouTube: https://www.youtube.com/channel/UCDEcv7CGkTdbwTrhsz1MaFw
+- Instagram: [@andep_c9](https://www.instagram.com/andep_c9/)

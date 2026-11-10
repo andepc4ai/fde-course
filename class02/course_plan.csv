@@ -1,0 +1,15 @@
+module,name,first_class,last_class
+0,Orientation and free setup,1,5
+1,Python,6,53
+2,SQL and databases,54,89
+3,"Git, APIs and the web",90,101
+4,How AI and LLMs work,102,127
+5,Embeddings and vector search,128,141
+6,RAG project: HR policy assistant,142,158
+7,Tool use,159,166
+8,AI agents,167,178
+9,Deployment and cloud,179,192
+10,Production quality,193,201
+11,Text-to-SQL,202,208
+12,The customer side,209,216
+13,Capstone and career,217,229

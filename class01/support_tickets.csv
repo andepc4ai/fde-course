@@ -1,0 +1,21 @@
+ticket_id,date,branch,category,description
+T001,2026-10-01,Hyderabad,Login,Customer cannot log in to the mobile app
+T002,2026-10-01,Vijayawada,Payment,UPI payment debited but order not confirmed
+T003,2026-10-02,Hyderabad,Login,OTP not received on phone
+T004,2026-10-02,Warangal,Delivery,Order delayed by 2 days
+T005,2026-10-03,Hyderabad,Payment,Refund not received after cancellation
+T006,2026-10-03,Vijayawada,Login,Password reset link expired
+T007,2026-10-04,Hyderabad,Delivery,Wrong item delivered
+T008,2026-10-04,Warangal,Payment,Card payment failed twice
+T009,2026-10-05,Hyderabad,Login,App logs out every few minutes
+T010,2026-10-05,Vijayawada,Payment,UPI payment debited but order not confirmed
+T011,2026-10-06,Hyderabad,Login,OTP not received on phone
+T012,2026-10-06,Warangal,Delivery,Delivery partner could not find address
+T013,2026-10-07,Hyderabad,Payment,Charged twice for one order
+T014,2026-10-07,Vijayawada,Login,Account locked after 3 attempts
+T015,2026-10-08,Hyderabad,Login,OTP not received on phone
+T016,2026-10-08,Warangal,Payment,Refund not received after cancellation
+T017,2026-10-09,Hyderabad,Delivery,Order delayed by 1 day
+T018,2026-10-09,Vijayawada,Login,Cannot log in after app update
+T019,2026-10-10,Hyderabad,Payment,UPI payment debited but order not confirmed
+T020,2026-10-10,Warangal,Login,OTP not received on phone
