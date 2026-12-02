@@ -15,6 +15,11 @@ All programs use only Python's built-in libraries, so there is nothing extra to 
 | [lesson06](lesson06) | Class 6: Your first Python program: print and comments | `receipt.py` prints a shop receipt |
 | [lesson07](lesson07) | Class 7: Variables and naming rules | `order_summary.py` uses variables for an order |
 | [lesson08](lesson08) | Class 8: Data types: int, float, str and bool | `data_types.py` shows each type and its surprises |
+| [lesson09](lesson09) | Class 9: Type conversion and common mistakes | `convert_bill.py` converts text to numbers before adding |
+| [lesson10](lesson10) | Class 10: Operators: arithmetic, comparison and logical | `shop_rules.py` turns a shop's offer rules into code |
+| [lesson11](lesson11) | Class 11: Strings, Part 1: indexing and slicing | `order_code.py` takes an order code apart |
+| [lesson12](lesson12) | Class 12: Strings, Part 2: methods for cleaning text | `clean_text.py` cleans a messy row from a client file |
+| [lesson13](lesson13) | Class 13: Strings, Part 3: f-strings and formatting | `invoice.py` prints a neat bill with f-strings |
 
 ## How to run
 
