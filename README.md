@@ -20,6 +20,11 @@ All programs use only Python's built-in libraries, so there is nothing extra to 
 | [lesson11](lesson11) | Class 11: Strings, Part 1: indexing and slicing | `order_code.py` takes an order code apart |
 | [lesson12](lesson12) | Class 12: Strings, Part 2: methods for cleaning text | `clean_text.py` cleans a messy row from a client file |
 | [lesson13](lesson13) | Class 13: Strings, Part 3: f-strings and formatting | `invoice.py` prints a neat bill with f-strings |
+| [lesson14](lesson14) | Class 14: Input and output: building a simple calculator | `calculator.py` asks for two numbers and prints the results |
+| [lesson15](lesson15) | Class 15: Making decisions: if, elif and else | `discount.py` picks the discount for a bill |
+| [lesson16](lesson16) | Class 16: Nested conditions and match | `delivery.py` sets delivery days and fee by city and membership |
+| [lesson17](lesson17) | Class 17: Loops, Part 1: for loops and range() | `sales_report.py` totals a week of sales |
+| [lesson18](lesson18) | Class 18: Loops, Part 2: while, break and continue | `pin_check.py` checks a PIN with 3 attempts |
 
 ## How to run
 
