@@ -25,6 +25,11 @@ All programs use only Python's built-in libraries, so there is nothing extra to 
 | [lesson16](lesson16) | Class 16: Nested conditions and match | `delivery.py` sets delivery days and fee by city and membership |
 | [lesson17](lesson17) | Class 17: Loops, Part 1: for loops and range() | `sales_report.py` totals a week of sales |
 | [lesson18](lesson18) | Class 18: Loops, Part 2: while, break and continue | `pin_check.py` checks a PIN with 3 attempts |
+| [lesson19](lesson19) | Class 19: Lists, Part 1: creating, adding and removing | `cart.py` manages a shopping cart |
+| [lesson20](lesson20) | Class 20: Lists, Part 2: sorting, searching and slicing | `top_days.py` summarises a week of sales |
+| [lesson21](lesson21) | Class 21: List comprehensions | `clean_prices.py` cleans a messy price list |
+| [lesson22](lesson22) | Class 22: Tuples and sets | `attendance.py` compares attendance across two days |
+| [lesson23](lesson23) | Class 23: Dictionaries, Part 1: keys, values and lookups | `inventory.py` keeps a shop's stock |
 
 ## How to run
 
