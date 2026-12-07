@@ -30,6 +30,7 @@ All programs use only Python's built-in libraries, so there is nothing extra to 
 | [lesson21](lesson21) | Class 21: List comprehensions | `clean_prices.py` cleans a messy price list |
 | [lesson22](lesson22) | Class 22: Tuples and sets | `attendance.py` compares attendance across two days |
 | [lesson23](lesson23) | Class 23: Dictionaries, Part 1: keys, values and lookups | `inventory.py` keeps a shop's stock |
+| [lesson24](lesson24) | Class 24: Dictionaries, Part 2: nested data from real APIs | `order_api.py` reads a nested order from an API response |
 
 ## How to run
 
