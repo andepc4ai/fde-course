@@ -30,7 +30,15 @@ All programs use only Python's built-in libraries, so there is nothing extra to 
 | [lesson21](lesson21) | Class 21: List comprehensions | `clean_prices.py` cleans a messy price list |
 | [lesson22](lesson22) | Class 22: Tuples and sets | `attendance.py` compares attendance across two days |
 | [lesson23](lesson23) | Class 23: Dictionaries, Part 1: keys, values and lookups | `inventory.py` keeps a shop's stock |
-| [lesson24](lesson24) | Class 24: Dictionaries, Part 2: nested data from real APIs | `order_api.py` reads a nested order from an API response |
+| [lesson24](lesson24) | Class 24: Dictionaries, Part 2: nested data from real APIs | `order_api.py` reads a nested order from an API response; `practice.py` has the practice tasks |
+| [lesson25](lesson25) | Class 25: Functions, Part 1: parameters and return values | `billing.py` writes a shop's billing rules as functions; `practice.py` has the practice tasks |
+| [lesson26](lesson26) | Class 26: Functions, Part 2: default and keyword arguments | `make_bill.py` is one billing function for many callers; `practice.py` has the practice tasks |
+| [lesson27](lesson27) | Class 27: Functions, Part 3: *args, **kwargs and scope | `invoice.py` builds an invoice for any order; `practice.py` has the practice tasks |
+| [lesson28](lesson28) | Class 28: Lambda, map, filter and sorting with a key | `products.py` answers a client's questions in one line each; `practice.py` has the practice tasks |
+
+## Practice
+
+From Class 24 on, each lesson folder also has a `practice.py` with the class's practice tasks and homework. Try each task, run the file, then check your answer in the video.
 
 ## How to run
 
