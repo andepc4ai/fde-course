@@ -1,0 +1,13 @@
+[
+  {"id": 101, "customer": {"name": "Suresh", "city": "Hyderabad"},
+   "items": [{"name": "rice", "qty": 2, "price": 60},
+             {"name": "oil", "qty": 1, "price": 150}],
+   "paid": true},
+  {"id": 102, "customer": {"name": "Kiran", "city": "Chennai"},
+   "items": [{"name": "ghee", "qty": 1, "price": 550}],
+   "paid": false},
+  {"id": 103, "customer": {"name": "Arjun", "city": "Hyderabad"},
+   "items": [{"name": "dal", "qty": 3, "price": 90},
+             {"name": "rice", "qty": 1, "price": 60}],
+   "paid": true}
+]
