@@ -1,0 +1,5 @@
+# Project: sales file cleaner
+pandas==3.1.2
+openpyxl==3.1.5
+requests>=2.32   # any newer version is fine
+pytest           # tests only
